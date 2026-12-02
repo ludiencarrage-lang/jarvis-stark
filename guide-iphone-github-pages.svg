@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+<title id="title">Installer JARVIS sur iPhone avec GitHub Pages</title>
+<desc id="desc">Guide visuel en français : activer GitHub Pages dans les paramètres du dépôt puis ouvrir JARVIS dans Safari et l’ajouter à l’écran d’accueil.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#071323"/><stop offset="1" stop-color="#030810"/></linearGradient>
+  <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#35c4ff"/><stop offset="1" stop-color="#1673e8"/></linearGradient>
+  <linearGradient id="glow" x2="1" y2="1"><stop stop-color="#58d8ff" stop-opacity=".2"/><stop offset="1" stop-color="#1769e8" stop-opacity=".03"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+  <style>
+    .sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',monospace}.white{fill:#f1f7ff}.muted{fill:#9db1c7}.blue{fill:#6bd5ff}.small{font-size:23px}.body{font-size:27px}.step{font-size:29px;font-weight:700}.title{font-size:54px;font-weight:700;letter-spacing:-1px}
+  </style>
+</defs>
+<rect width="1200" height="1600" fill="url(#bg)"/>
+<circle cx="1010" cy="100" r="190" fill="#1487ef" opacity=".1" filter="url(#shadow)"/>
+<text x="80" y="85" class="mono blue" font-size="21" letter-spacing="5">GUIDE D’INSTALLATION · IPHONE</text>
+<text x="80" y="165" class="sans white title">JARVIS sur ton iPhone</text>
+<text x="80" y="215" class="sans muted" font-size="26">Pas besoin de l’App Store : on l’ajoute à l’écran d’accueil.</text>
+
+<!-- Step 1 -->
+<rect x="65" y="270" width="1070" height="445" rx="28" fill="#0a1524" stroke="#1c3853" stroke-width="2"/>
+<circle cx="115" cy="325" r="27" fill="url(#blue)"/><text x="115" y="335" text-anchor="middle" class="sans white" font-size="28" font-weight="700">1</text>
+<text x="165" y="335" class="sans white step">Active GitHub Pages</text>
+<text x="105" y="385" class="sans muted body">Dans ton dépôt, ouvre <tspan fill="#fff" font-weight="700">Settings</tspan>, puis <tspan fill="#fff" font-weight="700">Pages</tspan>.</text>
+<!-- browser settings mockup -->
+<rect x="105" y="420" width="990" height="240" rx="16" fill="#0d1d30" stroke="#294764" stroke-width="2"/>
+<rect x="105" y="420" width="990" height="47" rx="16" fill="#12263b"/>
+<circle cx="132" cy="443" r="6" fill="#ff6f77"/><circle cx="153" cy="443" r="6" fill="#ffc45b"/><circle cx="174" cy="443" r="6" fill="#59d99b"/>
+<text x="210" y="451" class="mono muted" font-size="18">github.com / ludiencarrage-lang / jarvis-stark</text>
+<text x="145" y="512" class="sans muted" font-size="22">Settings</text>
+<rect x="130" y="532" width="230" height="44" rx="9" fill="#123554" stroke="#2c95d0"/>
+<text x="155" y="562" class="sans white" font-size="22" font-weight="700">Pages</text>
+<text x="405" y="513" class="sans white" font-size="23" font-weight="700">Build and deployment</text>
+<text x="405" y="554" class="sans muted" font-size="19">Source</text>
+<rect x="405" y="570" width="275" height="47" rx="8" fill="#08111d" stroke="#3a5b79"/>
+<text x="425" y="600" class="sans white" font-size="19">Deploy from a branch</text>
+<text x="720" y="554" class="sans muted" font-size="19">Branch</text>
+<rect x="720" y="570" width="130" height="47" rx="8" fill="#08111d" stroke="#3a5b79"/>
+<text x="746" y="600" class="sans white" font-size="19">main</text>
+<rect x="865" y="570" width="145" height="47" rx="8" fill="#08111d" stroke="#3a5b79"/>
+<text x="890" y="600" class="sans white" font-size="19">/(root)</text>
+<text x="405" y="645" class="sans blue" font-size="18">Choisis ces options, puis appuie sur Save.</text>
+
+<!-- connector -->
+<path d="M600 730v48" stroke="#309de0" stroke-width="4" stroke-dasharray="8 9"/><path d="m588 768 12 14 12-14" fill="none" stroke="#58cbff" stroke-width="4"/>
+
+<!-- Step 2 -->
+<rect x="65" y="790" width="1070" height="600" rx="28" fill="#0a1524" stroke="#1c3853" stroke-width="2"/>
+<circle cx="115" cy="845" r="27" fill="url(#blue)"/><text x="115" y="855" text-anchor="middle" class="sans white" font-size="28" font-weight="700">2</text>
+<text x="165" y="855" class="sans white step">Ouvre et installe l’app</text>
+<text x="105" y="904" class="sans muted body">Attends le déploiement, puis suis les étapes dans Safari.</text>
+
+<!-- phone -->
+<rect x="130" y="950" width="290" height="360" rx="42" fill="#03070d" stroke="#4b6781" stroke-width="4"/>
+<rect x="145" y="972" width="260" height="322" rx="28" fill="url(#glow)"/>
+<rect x="220" y="962" width="110" height="15" rx="8" fill="#263a4d"/>
+<text x="275" y="1030" text-anchor="middle" class="mono blue" font-size="16" letter-spacing="3">JARVIS</text>
+<circle cx="275" cy="1140" r="70" fill="#092744" stroke="#42c8ff" stroke-width="3"/>
+<circle cx="275" cy="1140" r="54" fill="none" stroke="#2d9fe5" stroke-width="2" stroke-dasharray="6 9"/>
+<text x="275" y="1154" text-anchor="middle" class="sans white" font-size="50">J</text>
+<text x="275" y="1232" text-anchor="middle" class="sans muted" font-size="16">TON ASSISTANT PERSONNEL</text>
+<circle cx="275" cy="1278" r="4" fill="#d5e6f4"/>
+<!-- steps -->
+<g class="sans">
+  <circle cx="505" cy="982" r="20" fill="#123858"/><text x="505" y="990" text-anchor="middle" class="white" font-size="19" font-weight="700">1</text>
+  <text x="545" y="990" class="white" font-size="25" font-weight="700">Sur ton iPhone, ouvre Safari.</text>
+  <text x="545" y="1024" class="muted" font-size="20">Va sur l’adresse de JARVIS :</text>
+  <rect x="545" y="1040" width="500" height="53" rx="9" fill="#06101b" stroke="#29506c"/>
+  <text x="565" y="1074" class="blue" font-size="19">ludiencarrage-lang.github.io/jarvis-stark/</text>
+
+  <circle cx="505" cy="1140" r="20" fill="#123858"/><text x="505" y="1148" text-anchor="middle" class="white" font-size="19" font-weight="700">2</text>
+  <text x="545" y="1148" class="white" font-size="25" font-weight="700">Appuie sur Partager</text>
+  <text x="545" y="1182" class="muted" font-size="20">Le bouton carré avec une flèche vers le haut.</text>
+
+  <circle cx="505" cy="1232" r="20" fill="#123858"/><text x="505" y="1240" text-anchor="middle" class="white" font-size="19" font-weight="700">3</text>
+  <text x="545" y="1240" class="white" font-size="25" font-weight="700">« Sur l’écran d’accueil »</text>
+  <text x="545" y="1274" class="muted" font-size="20">Puis touche Ajouter. L’icône apparaît sur l’iPhone.</text>
+</g>
+<rect x="475" y="1320" width="590" height="42" rx="10" fill="#0c2638" stroke="#20618b"/>
+<text x="495" y="1348" class="sans blue" font-size="18">Micro : autorise Safari à y accéder quand il le demande.</text>
+
+<text x="80" y="1460" class="sans muted" font-size="20">Astuce : si l’adresse ne s’ouvre pas encore, attends quelques minutes après avoir activé Pages.</text>
+<text x="80" y="1520" class="mono blue" font-size="18" letter-spacing="3">JARVIS · GUIDE SIMPLE POUR DÉBUTER</text>
+</svg>

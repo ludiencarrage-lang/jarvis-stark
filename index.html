@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050a13">
+  <meta name="description" content="JARVIS — votre assistant personnel, disponible par écrit et à la voix.">
+  <title>JARVIS — Assistant personnel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="JARVIS accueil"><span class="brand-mark">J</span><span>JARVIS<span class="brand-sub">PERSONAL AI</span></span></a>
+      <div class="system-status"><span class="status-dot"></span><span>SYSTÈME EN LIGNE</span></div>
+      <button class="icon-button" id="settings-button" aria-label="Paramètres" title="Paramètres"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 0 0-1.8.68l-.04.07h-3.4l-.03-.08a1.7 1.7 0 0 0-1.49-1.08 1.7 1.7 0 0 0-.83.15l-.08.04-2.94-1.7.02-.08a1.7 1.7 0 0 0-.68-1.8l-.07-.04v-3.4l.08-.03a1.7 1.7 0 0 0 1.08-1.49 1.7 1.7 0 0 0-.15-.83l-.04-.08 1.7-2.94.08.02a1.7 1.7 0 0 0 1.8-.68l.04-.07h3.4l.03.08a1.7 1.7 0 0 0 1.49 1.08 1.7 1.7 0 0 0 .83-.15l.08-.04 2.94 1.7-.02.08a1.7 1.7 0 0 0 .68 1.8l.07.04v3.4z"/></svg></button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="greeting">
+        <div class="eyebrow"><span class="eyebrow-line"></span> INTERFACE NEURALE <span class="eyebrow-line"></span></div>
+        <h1 id="greeting">Bonjour, <span>comment puis-je vous aider&nbsp;?</span></h1>
+        <p class="hero-description">Votre assistant personnel est à votre écoute.</p>
+
+        <div class="core-wrap">
+          <div class="core-orbit orbit-one"></div><div class="core-orbit orbit-two"></div><div class="core-orbit orbit-three"></div>
+          <div class="core-glow"></div>
+          <button class="core-button" id="voice-button" aria-label="Parler à JARVIS"><span class="core-inner"><span class="core-letter">J</span><span class="core-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span></button>
+          <div class="core-caption" id="voice-hint">APPUYEZ POUR PARLER</div>
+          <span class="core-coordinate coordinate-left">51°30'26.4"N</span><span class="core-coordinate coordinate-right">0°07'39.0"W</span>
+        </div>
+
+        <div class="quick-prompts" aria-label="Suggestions">
+          <button class="prompt-chip" data-prompt="Bonjour JARVIS, présente-toi."><span>✦</span> Fais connaissance</button>
+          <button class="prompt-chip" data-prompt="Donne-moi une idée pour être plus productif aujourd’hui."><span>⌁</span> Aide-moi à m'organiser</button>
+          <button class="prompt-chip" data-prompt="Raconte-moi quelque chose d’intéressant."><span>◈</span> Surprends-moi</button>
+        </div>
+      </section>
+
+      <section class="conversation" aria-label="Conversation avec JARVIS">
+        <div class="conversation-heading"><div><span class="live-dot"></span> CONVERSATION <span class="conversation-count" id="message-count">01</span></div><button id="clear-chat" class="text-button">Effacer</button></div>
+        <div class="messages" id="messages" aria-live="polite" aria-relevant="additions text">
+          <article class="message assistant-message"><div class="avatar">J</div><div class="message-content"><div class="message-meta">JARVIS <time>MAINTENANT</time></div><p>Bonjour. Je suis JARVIS, votre assistant personnel. Écrivez-moi ou appuyez sur le cercle pour parler. <span class="muted">La disponibilité de la voix dépend de votre navigateur.</span></p></div></article>
+        </div>
+        <form class="composer" id="chat-form"><label class="sr-only" for="message-input">Votre message</label><input id="message-input" type="text" placeholder="Écrivez un message à JARVIS…" autocomplete="off" maxlength="1000"><button type="button" class="composer-mic" id="composer-mic" aria-label="Dicter un message" title="Dicter un message"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg></button><button class="send-button" type="submit" aria-label="Envoyer le message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></svg></button></form>
+        <div class="composer-note">JARVIS peut se tromper. Vérifiez les informations importantes.</div>
+      </section>
+    </main>
+
+    <footer><span>JARVIS <span class="footer-dot">·</span> TOUJOURS À VOTRE SERVICE</span><span class="footer-right">CONÇU POUR VOUS <span class="footer-star">✦</span></span></footer>
+  </div>
+
+  <dialog id="settings-dialog" class="settings-dialog">
+    <form method="dialog"><div class="dialog-header"><div><div class="dialog-kicker">PERSONNALISATION</div><h2>Paramètres vocaux</h2></div><button class="icon-button close-dialog" aria-label="Fermer">×</button></div>
+      <label class="field-label" for="language-select">Langue de conversation</label><select id="language-select"><option value="fr-FR">Français</option><option value="en-US">English</option><option value="es-ES">Español</option><option value="de-DE">Deutsch</option><option value="it-IT">Italiano</option><option value="pt-BR">Português</option><option value="ja-JP">日本語</option></select>
+      <label class="field-label" for="voice-select">Voix de lecture <span class="optional">(selon votre appareil)</span></label><select id="voice-select"><option value="">Voix par défaut</option></select>
+      <label class="toggle-row"><span><strong>Lire les réponses à voix haute</strong><small>La voix peut être désactivée à tout moment.</small></span><input id="speak-toggle" type="checkbox" checked><span class="toggle-ui"></span></label>
+      <p class="settings-note">Les voix disponibles sont fournies par votre navigateur ou votre système. Choisissez une voix masculine si elle est proposée.</p>
+      <button class="save-button" value="close">Terminé <span>→</span></button>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
